@@ -180,3 +180,9 @@ button{background:none;border:none;cursor:pointer}
   .institucional-texto{padding:4.5rem 6vw}
   .bloco-premium + .bloco{margin-top:4rem}
 }
+
+/* Mobile (<764px): fixa as grades de itens em 2 colunas — com auto-fill,
+   telas estreitas caíam para coluna única e deixavam a tela pela metade vazia */
+@media (max-width:764px){
+  .grade{grid-template-columns:repeat(2,1fr)}
+}
